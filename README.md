@@ -1,22 +1,21 @@
-# Iliya Tabkh Zagros — Multilingual Website
+# وب‌سایت رسمی ایلیا طبخ زاگرس
 
-Static, responsive five-language website (Persian, English, Arabic, Turkish, French).
+وب‌سایت استاتیک، واکنش‌گرا و چندزبانه با پنج زبان فارسی، انگلیسی، عربی، ترکی و فرانسوی.
 
-## Pages per language
-- Home: `index.html`
-- About: `about.html`
-- Services: `services.html`
-- Chef & Team: `team.html`
-- Gallery: `gallery.html`
-- Contact: `contact.html`
+## ساختار
+- `fa/` فارسی (RTL)
+- `en/` انگلیسی (LTR)
+- `ar/` عربی (RTL)
+- `tr/` ترکی (LTR)
+- `fr/` فرانسوی (LTR)
 
-Language folders: `fa/`, `en/`, `ar/`, `tr/`, `fr/`.
+هر پوشه شامل هفت صفحه است: خانه، درباره ما، خدمات، سرآشپز و تیم، گالری، روش همکاری و تماس. فایل‌های مشترک CSS، JavaScript و رسانه‌ها در ریشه و پوشه `assets/` قرار دارند. صفحه ریشه `index.html` به نسخه فارسی هدایت می‌شود.
 
-## Publish
-Upload the contents of this folder to the root of your GitHub repository. Keep the `assets` folder and all five language folders at the same level. The root `index.html` redirects to Persian.
+## انتشار در Cloudflare Pages
+Framework preset: None؛ Build command: خالی؛ Build output directory: `/` یا ریشه پروژه.
 
-## Contact form
-The form uses `mailto:` and opens the visitor's email application. It does not send data to a server or database.
+## فرم تماس
+فرم تماس با `mailto:` برنامه ایمیل بازدیدکننده را باز می‌کند و اطلاعات را در سرور ذخیره نمی‌کند.
 
-## Before public launch
-Confirm the phone numbers, email, Instagram account, and Isfahan address. Add any approved original chef/team photographs to the gallery. The supplied banner image is stored at `assets/images/hero-banner.png`.
+## پیش از انتشار عمومی
+اطلاعات تماس، نشانی، شماره‌ها و حساب شبکه اجتماعی را با مالک تأیید کنید.
